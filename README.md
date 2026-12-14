@@ -239,12 +239,6 @@ The code of the project lives in the official ALPINE organisation, [alpine-robot
 
 <a id="videos"></a>
 ## 🎬 Videos
-
-- ▶️ [Jump test on the lab wall](media/jump_test_lab_wall.mp4)
-- ▶️ [Winches and robot body in the lab](media/winches_and_body_lab.mp4)
-- ▶️ [Winch test with current measurement on the multimeter](media/winch_current_measurement.mp4)
-- ▶️ [Winch drum test outdoors](media/winch_drum_outdoor_test.mp4)
-
 **On YouTube**
 
 - ▶️ [Video of the ALPINE robot presented at the IROS conference](https://www.youtube.com/watch?v=ANr4rr6-7jc)
